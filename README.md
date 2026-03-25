@@ -14,3 +14,27 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# 👋 Hello, I'm YeRin Moon
+---
+## 🚀 About Me
+- 🎓 B.S. in Data Science, Seoul Women's University of Korea
+- 💡 Interested in Data Mining, ML/DL
+---
+## 🛠 Tech Stack
+
+### 💻 Languages
+[Python], [SQL], [Java], [R]
+
+### 📊 Data & ML
+- Pandas, NumPy, Scikit-learn / PyTorch,TensorFlow
+
+--- 
+## 🔥Activities
+- BITAmin (AI Club) — 16th member | (Jul 2025 – present)
+---
+## 📫 Contact
+- Email: [myr87344548@swu.ac.kr]
+---
+
+

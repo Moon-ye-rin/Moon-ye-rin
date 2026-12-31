@@ -171,7 +171,7 @@
 
 ## 🏅 자격증
 
-- **ADsP** 데이터분석 준전문가
-- **SQLD** SQL 개발자
-- **GA4** Google Analytics 4
-- **OPIc IH** 영어 말하기
+- **ADsP** (데이터분석 준전문가)
+- **SQLD** (SQL 개발자)
+- **GAIQ** (Google Analytics Individual Certification)
+- **OPIc(영어)** (IH)

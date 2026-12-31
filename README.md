@@ -149,13 +149,29 @@
 
 ## 🌱 활동
 
-<a href="assets/timeline.svg">
-<picture>
-<source media="(max-width: 600px)" srcset="assets/timeline-mobile.svg">
-<img src="assets/timeline.svg" width="100%" alt="2022 서울여자대학교 데이터사이언스학과 입학, 2023 학과 학생회, 2024 LG Aimers 5·6기 수료와 소학회 AM.SWU, 2025 BITAmin 16기와 BDA학회 10기와 알고리즘 스터디, 2026 SSAFY 16기와 BITAmin 16기와 서울여자대학교 졸업">
-</picture>
-</a>
+> 🌑 **2022**
+> - 서울여자대학교 데이터사이언스학과 입학
+>
+> 🌒 **2023**
+> - 데이터사이언스학과 학생회
+>
+> 🌓 **2024**
+> - LG Aimers 5·6기 수료
+> - 데이터사이언스학과 소학회 AM.SWU
+>
+> 🌔 **2025**
+> - 빅데이터 분석 연합동아리 BITAmin 16기
+> - BDA학회 10기
+> - [알고리즘 스터디 알잘딱깔코](https://github.com/Moon-ye-rin/aljalddakggalco)
+>
+> 🌕 **2026**
+> - 삼성청년SW·AI아카데미(SSAFY) 16기
+> - 빅데이터 분석 연합동아리 BITAmin 16기
+> - 서울여자대학교 데이터사이언스학과 졸업
 
 ## 🏅 자격증
 
-<img alt="ADsP 데이터분석 준전문가" src="https://img.shields.io/badge/ADsP-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%20%EC%A4%80%EC%A0%84%EB%AC%B8%EA%B0%80-4C5FD5?style=for-the-badge&labelColor=2A3268"> <img alt="SQLD SQL 개발자" src="https://img.shields.io/badge/SQLD-SQL%20%EA%B0%9C%EB%B0%9C%EC%9E%90-2F3E9E?style=for-the-badge&labelColor=2A3268"> <img alt="GA4 Google Analytics" src="https://img.shields.io/badge/GA4-Google%20Analytics-E37400?style=for-the-badge&labelColor=2A3268"> <img alt="OPIc IH" src="https://img.shields.io/badge/OPIc-IH-B7791F?style=for-the-badge&labelColor=2A3268">
+- **ADsP** 데이터분석 준전문가
+- **SQLD** SQL 개발자
+- **GA4** Google Analytics 4
+- **OPIc IH** 영어 말하기

@@ -4,13 +4,14 @@
 
 <img alt="Data Engineering" src="https://img.shields.io/badge/Data%20Engineering-2F3E9E?style=for-the-badge"> <img alt="AI Agent" src="https://img.shields.io/badge/AI%20Agent-4C5FD5?style=for-the-badge"> <img alt="RAG" src="https://img.shields.io/badge/RAG-FF8A73?style=for-the-badge"> <img alt="Recommendation" src="https://img.shields.io/badge/Recommendation-B7791F?style=for-the-badge">
 
-📮 myr1106@naver.com
+📮 myr87344548@swu.ac.kr
 
 </div>
 
 ## 👋 소개
 
-- 🎓 데이터사이언스를 전공하고, SSAFY에서 데이터 엔지니어링과 AI Agent 프로젝트를 진행했습니다.
+- 🎓 서울여자대학교에서 데이터사이언스를 전공하고, SSAFY에서 데이터 엔지니어링과 AI Agent를 다뤘습니다.
+- 🧩 문제를 구조화하고, 분석 결과를 **인사이트와 의사결정으로 연결**하는 데 집중합니다.
 - 🔎 데이터를 모으는 데서 끝내지 않고, **맞는 데이터인지 확인하고 실제로 쓰이는 기능까지** 만듭니다.
 - 🎯 AI·데이터 직무를 목표로 하고 있습니다.
 
@@ -18,11 +19,12 @@
 
 | 분야 | 기술 |
 | --- | --- |
-| **⚙️ 파이프라인** | <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"> <img alt="Flink" src="https://img.shields.io/badge/Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white"> <img alt="Spark" src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"> <img alt="HDFS" src="https://img.shields.io/badge/HDFS-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"> |
-| **🗄️ 저장·검색** | <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"> <img alt="Chroma" src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge"> |
-| **🧠 AI·분석** | <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"> <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-2E7D32?style=for-the-badge"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"> |
-| **🚀 서비스·환경** | <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> |
-| **💻 언어** | <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4B5563?style=for-the-badge"> <img alt="Java" src="https://img.shields.io/badge/Java-437291?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"> |
+| **⚙️ 처리** | <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"> <img alt="Flink" src="https://img.shields.io/badge/Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white"> <img alt="Spark" src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"> <img alt="HDFS" src="https://img.shields.io/badge/HDFS-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"> |
+| **🗄️ 저장** | <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"> <img alt="Chroma" src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge"> |
+| **🧠 AI·ML** | <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"> <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-2E7D32?style=for-the-badge"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-1F6FB2?style=for-the-badge"> |
+| **📊 분석** | <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"> <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge"> |
+| **🚀 서비스** | <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> |
+| **💻 언어** | <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4B5563?style=for-the-badge"> <img alt="Java" src="https://img.shields.io/badge/Java-437291?style=for-the-badge&logo=openjdk&logoColor=white"> |
 
 ## 📌 프로젝트
 
@@ -62,34 +64,73 @@
 </td>
 <td width="50%" valign="top">
 <h3>🐂🐻 <a href="https://github.com/Moon-ye-rin/multi-agent-trading">Bull vs Bear 시황 브리핑</a></h3>
-<p><b>매수와 매도 Agent가 토론하는 주식 시황 브리핑</b><br><sub>2026.03 ~ 2026.06 · BITAmin · 팀</sub></p>
+<p><b>매수와 매도 Agent가 토론하는 주식 시황 브리핑</b><br><sub>2026.03 ~ 2026.06 · BITAmin · 팀장</sub></p>
 <ul>
-<li>섹터 데이터 수집과 분석 Agent</li>
-<li>뉴스 헤드라인 수집</li>
-<li>Streamlit 대시보드</li>
+<li>종목 섹터 Agent 구현, 데이터 수집·전처리</li>
+<li>거시·섹터·심리 분석을 받아 Bull과 Bear가 토론</li>
+<li>🏆 핀넥트(FIN:NECT) 챌린지 서울 지역 대표팀 선정</li>
 </ul>
 <p><code>Multi-Agent</code> <code>LLM</code> <code>Streamlit</code></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🔬 논문 지식 그래프 가설 발굴</h3>
+<p><b>논문 사이의 숨은 연결을 찾아 새 가설을 제안하는 서비스</b><br><sub>2025.09 ~ 2025.12 · BITAmin · 팀</sub></p>
+<ul>
+<li>과학 논문 610,019편 수집, 전처리</li>
+<li>RotatE 링크 예측 모델링, MRR 0.87</li>
+<li>예측 결과를 LLM으로 설명하는 대시보드 제작</li>
+</ul>
+<p><code>PyKEEN</code> <code>Knowledge Graph</code> <code>LLM</code> <code>Streamlit</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>📈 한국형 액티브 ETF</h3>
+<p><b>외국인·기관 순매수 데이터로 구성한 Rule-based ETF</b><br><sub>2026.01 ~ 2026.02 · BITAmin · 팀</sub></p>
+<ul>
+<li>수급 데이터 수집, 전처리</li>
+<li>가중치·리밸런싱 주기·종목 수별 백테스트</li>
+<li>백테스트 1년 기준 KOSPI 200 대비 +78.47%p</li>
+</ul>
+<p><code>pykrx</code> <code>Backtesting</code> <code>Matplotlib</code> <code>Streamlit</code></p>
+</td>
+</tr>
 </table>
 
-<sub>🔒 링크가 없는 프로젝트는 현재 비공개 저장소입니다.</sub>
+<details>
+<summary><b>다른 프로젝트 보기</b></summary>
+<br>
+
+| 프로젝트 | 분야 | 소속 | 기간 |
+| --- | --- | --- | --- |
+| 자폐 아동 이미지를 활용한 감정 도움 서비스 | 컴퓨터비전 | BITAmin | 2025.07 ~ 2025.08 |
+| 지역축제 방문객 수 예측 | 머신러닝 | 서울여자대학교 | 2024.04 ~ 2024.06 |
+| 오렌지 품질 분류 및 예측 | 머신러닝 | AM.SWU | 2024.04 ~ 2024.06 |
+| 비정규직의 불안정 노동 해결방안 | 데이터시각화 | 서울여자대학교 | 2023.10 ~ 2023.12 |
+| OTT 플랫폼 '왓챠'의 소비층 확보 방안 | 데이터분석 | 서울여자대학교 | 2023.04 ~ 2023.06 |
+
+</details>
 
 ## 📄 논문
 
-**트리 기반 머신러닝 기법을 활용한 포트홀 발생 주요 요인 분석**<br>
-**문예린(제1저자)** 외 6명 · 한국통신학회 학술대회 · 2025.02
+**[트리 기반 머신러닝 기법을 활용한 포트홀 발생 주요 요인 분석](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12132267)**<br>
+**문예린(제1저자)** 외 6명 · 한국통신학회 학술대회논문집, 1015-1016 · 2025.02
 
 > 🕳️ 도로·교통·기상 등 8종의 서울시 데이터 333,858건을 통합해 XGBoost, LightGBM, CatBoost를 비교했습니다. LightGBM에서 풍속과 교통량이 주요 변수로 나타났습니다.<br>
+> 🙋 PM을 맡아 데이터 수집, 전처리, 시각화, 모델링, 발표를 진행했습니다.<br>
 > <sub>LightGBM F1 0.81, 1:1 언더샘플링 데이터 기준</sub>
 
 ## 🌱 활동과 자격
 
-- **SSAFY 16기** · 2026
-- **BITAmin 16기**, 빅데이터 연합동아리 · 2025.07 ~
-- **[알잘딱깔코](https://github.com/Moon-ye-rin/aljalddakggalco)**, 알고리즘 스터디 · 2025
-- **서울여자대학교 데이터사이언스학과** · 2022.03 입학
+| 시기 | 활동 |
+| --- | --- |
+| **2026** | 삼성청년SW·AI아카데미(SSAFY) 16기 |
+| **2025 ~ 2026** | 빅데이터 분석 연합동아리 BITAmin 16기 |
+| **2025** | BDA학회 10기, [알고리즘 스터디 알잘딱깔코](https://github.com/Moon-ye-rin/aljalddakggalco) |
+| **2024** | LG Aimers 5·6기 수료, 데이터사이언스학과 소학회 AM.SWU |
+| **2023** | 데이터사이언스학과 학생회 |
+| **2022.03 ~ 2026.08** | 서울여자대학교 데이터사이언스학과 |
 
-<img alt="ADsP" src="https://img.shields.io/badge/ADsP-4C5FD5?style=flat-square"> <img alt="SQLD" src="https://img.shields.io/badge/SQLD-4C5FD5?style=flat-square"> <img alt="Google Analytics 4" src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat-square&logo=googleanalytics&logoColor=white">
+<img alt="ADsP 2024.09" src="https://img.shields.io/badge/ADsP%202024.09-4C5FD5?style=flat-square"> <img alt="SQLD 2025.04" src="https://img.shields.io/badge/SQLD%202025.04-4C5FD5?style=flat-square"> <img alt="OPIc IH 2026.03" src="https://img.shields.io/badge/OPIc%20IH%202026.03-2F3E9E?style=flat-square"> <img alt="GA4 2026.05" src="https://img.shields.io/badge/GA4%202026.05-E37400?style=flat-square&logo=googleanalytics&logoColor=white">
 
 <img src="assets/footer.svg" width="100%" alt="">

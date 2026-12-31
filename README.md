@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="문예린 Yerin Moon. Connecting dots, creating meaning. 흩어진 점을 이어, 의미를 만듭니다">
+<img src="assets/banner.svg" width="100%" alt="문예린 Yerin Moon. Connecting dots, creating meaning. 흩어진 점을 이어, 의미를 만듭니다">
 
 <div align="center">
 

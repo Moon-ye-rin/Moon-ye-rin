@@ -4,7 +4,7 @@
 
 <img alt="Data Engineering" src="https://img.shields.io/badge/Data%20Engineering-2F3E9E?style=for-the-badge"> <img alt="AI Agent" src="https://img.shields.io/badge/AI%20Agent-4C5FD5?style=for-the-badge"> <img alt="RAG" src="https://img.shields.io/badge/RAG-FF8A73?style=for-the-badge"> <img alt="Recommendation" src="https://img.shields.io/badge/Recommendation-B7791F?style=for-the-badge">
 
-📮 myr87344548@swu.ac.kr
+📮 myr1106@naver.com
 
 </div>
 
@@ -30,9 +30,9 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>🐶 멍데이</h3>
-<p><b>산책하기 좋은 시간과 장소를 추천하는 반려견 서비스</b><br><sub>2026.12 · SSAFY 관통 프로젝트 · 2명</sub></p>
+<td width="360" valign="top"><p><b>🐶 멍데이</b></p><sub>2026.12<br>SSAFY 관통 프로젝트<br>2명</sub></td>
+<td width="900" valign="top">
+<p>산책하기 좋은 시간과 장소를 추천하는 반려견 서비스</p>
 <ul>
 <li>날씨·대기질과 서울의 동반 장소 709곳 수집·처리</li>
 <li>장소 임베딩, 유사 장소 추천, 코스 추천 계산</li>
@@ -40,9 +40,11 @@
 </ul>
 <p><code>Kafka</code> <code>Flink</code> <code>Airflow</code> <code>Elasticsearch</code> <code>RAG</code></p>
 </td>
-<td width="50%" valign="top">
-<h3>🧭 경제 학습 플래너</h3>
-<p><b>시간이 맞지 않으면 스스로 다시 계획하는 AI Agent</b><br><sub>2026.11 · SSAFY · 개인</sub></p>
+</tr>
+<tr>
+<td width="360" valign="top"><p><b>🧭 경제 학습 플래너</b></p><sub>2026.11<br>SSAFY<br>개인</sub></td>
+<td width="900" valign="top">
+<p>시간이 맞지 않으면 스스로 다시 계획하는 AI Agent</p>
 <ul>
 <li>분석, 계획, 실행, 평가, 재계획 흐름 구현</li>
 <li>LLM이 정한 Tool과 실행 순서를 서버에서 검증</li>
@@ -52,9 +54,9 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>📰 기사사이</h3>
-<p><b>8개 출처의 뉴스를 모으고 관련 기사를 추천하는 파이프라인</b><br><sub>2026.11 ~ 2026.12 · SSAFY · 팀</sub></p>
+<td width="360" valign="top"><p><b>📰 기사사이</b></p><sub>2026.11 ~ 2026.12<br>SSAFY<br>팀</sub></td>
+<td width="900" valign="top">
+<p>8개 출처의 뉴스를 모으고 관련 기사를 추천하는 파이프라인</p>
 <ul>
 <li>국내 뉴스 수집, 일일 배치, HDFS 적재</li>
 <li>임베딩 기반 관련 기사 추천과 웹 화면</li>
@@ -62,9 +64,11 @@
 </ul>
 <p><code>Airflow</code> <code>Spark</code> <code>HDFS</code> <code>pgvector</code></p>
 </td>
-<td width="50%" valign="top">
-<h3>🐂🐻 <a href="https://github.com/Moon-ye-rin/multi-agent-trading">Bull vs Bear 시황 브리핑</a></h3>
-<p><b>매수와 매도 Agent가 토론하는 주식 시황 브리핑</b><br><sub>2026.03 ~ 2026.06 · BITAmin · 팀장</sub></p>
+</tr>
+<tr>
+<td width="360" valign="top"><p><b>🐂🐻 <a href="https://github.com/Moon-ye-rin/multi-agent-trading">Bull vs Bear 시황 브리핑</a></b></p><sub>2026.03 ~ 2026.06<br>BITAmin<br>팀장</sub></td>
+<td width="900" valign="top">
+<p>매수와 매도 Agent가 토론하는 주식 시황 브리핑</p>
 <ul>
 <li>종목 섹터 Agent 구현, 데이터 수집·전처리</li>
 <li>거시·섹터·심리 분석을 받아 Bull과 Bear가 토론</li>
@@ -74,9 +78,9 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🔬 논문 지식 그래프 가설 발굴</h3>
-<p><b>논문 사이의 숨은 연결을 찾아 새 가설을 제안하는 서비스</b><br><sub>2025.09 ~ 2025.12 · BITAmin · 팀</sub></p>
+<td width="360" valign="top"><p><b>🔬 논문 지식 그래프 가설 발굴</b></p><sub>2025.09 ~ 2025.12<br>BITAmin<br>팀</sub></td>
+<td width="900" valign="top">
+<p>논문 사이의 숨은 연결을 찾아 새 가설을 제안하는 서비스</p>
 <ul>
 <li>과학 논문 610,019편 수집, 전처리</li>
 <li>RotatE 링크 예측 모델링, MRR 0.87</li>
@@ -84,9 +88,11 @@
 </ul>
 <p><code>PyKEEN</code> <code>Knowledge Graph</code> <code>LLM</code> <code>Streamlit</code></p>
 </td>
-<td width="50%" valign="top">
-<h3>📈 한국형 액티브 ETF</h3>
-<p><b>외국인·기관 순매수 데이터로 구성한 Rule-based ETF</b><br><sub>2026.01 ~ 2026.02 · BITAmin · 팀</sub></p>
+</tr>
+<tr>
+<td width="360" valign="top"><p><b>📈 한국형 액티브 ETF</b></p><sub>2026.01 ~ 2026.02<br>BITAmin<br>팀</sub></td>
+<td width="900" valign="top">
+<p>외국인·기관 순매수 데이터로 구성한 Rule-based ETF</p>
 <ul>
 <li>수급 데이터 수집, 전처리</li>
 <li>가중치·리밸런싱 주기·종목 수별 백테스트</li>
@@ -101,13 +107,13 @@
 <summary><b>다른 프로젝트 보기</b></summary>
 <br>
 
-| 프로젝트 | 분야 | 소속 | 기간 |
-| --- | --- | --- | --- |
-| 자폐 아동 이미지를 활용한 감정 도움 서비스 | 컴퓨터비전 | BITAmin | 2025.07 ~ 2025.08 |
-| 지역축제 방문객 수 예측 | 머신러닝 | 서울여자대학교 | 2024.04 ~ 2024.06 |
-| 오렌지 품질 분류 및 예측 | 머신러닝 | AM.SWU | 2024.04 ~ 2024.06 |
-| 비정규직의 불안정 노동 해결방안 | 데이터시각화 | 서울여자대학교 | 2023.10 ~ 2023.12 |
-| OTT 플랫폼 '왓챠'의 소비층 확보 방안 | 데이터분석 | 서울여자대학교 | 2023.04 ~ 2023.06 |
+<table>
+<tr><td width="360">2025.07 ~ 2025.08</td><td width="900">자폐 아동 이미지를 활용한 감정 도움 서비스<br><sub>컴퓨터비전 · BITAmin</sub></td></tr>
+<tr><td width="360">2024.04 ~ 2024.06</td><td width="900">지역축제 방문객 수 예측<br><sub>머신러닝 · 서울여자대학교</sub></td></tr>
+<tr><td width="360">2024.04 ~ 2024.06</td><td width="900">오렌지 품질 분류 및 예측<br><sub>머신러닝 · AM.SWU</sub></td></tr>
+<tr><td width="360">2023.10 ~ 2023.12</td><td width="900">비정규직의 불안정 노동 해결방안<br><sub>데이터시각화 · 서울여자대학교</sub></td></tr>
+<tr><td width="360">2023.04 ~ 2023.06</td><td width="900">OTT 플랫폼 '왓챠'의 소비층 확보 방안<br><sub>데이터분석 · 서울여자대학교</sub></td></tr>
+</table>
 
 </details>
 
@@ -122,14 +128,14 @@
 
 ## 🌱 활동과 자격
 
-| 시기 | 활동 |
-| --- | --- |
-| **2026** | 삼성청년SW·AI아카데미(SSAFY) 16기 |
-| **2025 ~ 2026** | 빅데이터 분석 연합동아리 BITAmin 16기 |
-| **2025** | BDA학회 10기, [알고리즘 스터디 알잘딱깔코](https://github.com/Moon-ye-rin/aljalddakggalco) |
-| **2024** | LG Aimers 5·6기 수료, 데이터사이언스학과 소학회 AM.SWU |
-| **2023** | 데이터사이언스학과 학생회 |
-| **2022.03 ~ 2026.08** | 서울여자대학교 데이터사이언스학과 |
+<table>
+<tr><td width="360"><b>2026</b></td><td width="900">삼성청년SW·AI아카데미(SSAFY) 16기</td></tr>
+<tr><td width="360"><b>2025 ~ 2026</b></td><td width="900">빅데이터 분석 연합동아리 BITAmin 16기</td></tr>
+<tr><td width="360"><b>2025</b></td><td width="900">BDA학회 10기, <a href="https://github.com/Moon-ye-rin/aljalddakggalco">알고리즘 스터디 알잘딱깔코</a></td></tr>
+<tr><td width="360"><b>2024</b></td><td width="900">LG Aimers 5·6기 수료, 데이터사이언스학과 소학회 AM.SWU</td></tr>
+<tr><td width="360"><b>2023</b></td><td width="900">데이터사이언스학과 학생회</td></tr>
+<tr><td width="360"><b>2022.03 ~ 2026.08</b></td><td width="900">서울여자대학교 데이터사이언스학과</td></tr>
+</table>
 
 <img alt="ADsP 2024.09" src="https://img.shields.io/badge/ADsP%202024.09-4C5FD5?style=flat-square"> <img alt="SQLD 2025.04" src="https://img.shields.io/badge/SQLD%202025.04-4C5FD5?style=flat-square"> <img alt="OPIc IH 2026.03" src="https://img.shields.io/badge/OPIc%20IH%202026.03-2F3E9E?style=flat-square"> <img alt="GA4 2026.05" src="https://img.shields.io/badge/GA4%202026.05-E37400?style=flat-square&logo=googleanalytics&logoColor=white">
 

@@ -174,4 +174,4 @@
 - **ADsP** (데이터분석 준전문가)
 - **SQLD** (SQL 개발자)
 - **GAIQ** (Google Analytics Individual Certification)
-- **OPIc(영어)** (IH)
+- **OPIc(영어)** IH
